@@ -1,0 +1,742 @@
+{
+ "cv/meera": {
+  "score": 100,
+  "summary": "The candidate demonstrates extensive experience in training, optimizing, and deploying production computer vision models with PyTorch and TensorRT. The résumé provides no gaps across the required criteria.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Trained object detection models on custom data",
+    "must": true,
+    "weight": 3,
+    "rating": 3,
+    "quote": "Trained YOLO and RT-DETR detectors on 48,000 images we labelled from our own conveyor belts",
+    "gap": ""
+   },
+   {
+    "id": "c2",
+    "label": "Shipped a computer vision system to production",
+    "must": true,
+    "weight": 3,
+    "rating": 3,
+    "quote": "Deployed the detector to 60 packing stations, where it has run around the clock for 14 months",
+    "gap": ""
+   },
+   {
+    "id": "c3",
+    "label": "Python and PyTorch in professional work",
+    "must": true,
+    "weight": 2,
+    "rating": 3,
+    "quote": "Wrote the PyTorch training pipeline used by a team of five",
+    "gap": ""
+   },
+   {
+    "id": "c4",
+    "label": "Optimised inference for edge devices or real-time use",
+    "must": true,
+    "weight": 3,
+    "rating": 3,
+    "quote": "Cut inference from 41 ms to 9 ms on Jetson Orin with TensorRT and INT8 quantisation",
+    "gap": ""
+   },
+   {
+    "id": "c5",
+    "label": "Measured model quality and explained changes in metrics",
+    "must": false,
+    "weight": 2,
+    "rating": 3,
+    "quote": "Traced a 6-point drop in mAP to a lighting change on one line and added it to the test set",
+    "gap": ""
+   },
+   {
+    "id": "c6",
+    "label": "Built or cleaned training datasets",
+    "must": false,
+    "weight": 1,
+    "rating": 3,
+    "quote": "Cleaned 12,000 mislabelled boxes in CVAT, raising recall by 8 points",
+    "gap": ""
+   },
+   {
+    "id": "c7",
+    "label": "Docker and monitoring for deployed models",
+    "must": false,
+    "weight": 1,
+    "rating": 3,
+    "quote": "Prometheus alerts for blurred or blocked cameras, packaged with Docker",
+    "gap": ""
+   }
+  ],
+  "criteriaVersion": "5797f19ee7b1",
+  "retries": 0,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "cv/daniel": {
+  "score": 69,
+  "summary": "The candidate demonstrates hands-on experience fine-tuning Faster R-CNN, managing annotation quality, and deploying models via FastAPI and ONNX. The evidence for production monitoring is limited to a skill listing rather than described operational practices.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Trained object detection models on custom data",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Fine-tuned Faster R-CNN in PyTorch to ﬁnd damage on shipping containers, using 9,000 yard photos",
+    "gap": "No mention of training from scratch or custom architecture design."
+   },
+   {
+    "id": "c2",
+    "label": "Shipped a computer vision system to production",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Put the model into production behind a FastAPI service that checks 3,000 containers a day",
+    "gap": "Deployment infrastructure details beyond the FastAPI wrapper are not specified."
+   },
+   {
+    "id": "c3",
+    "label": "Python and PyTorch in professional work",
+    "must": true,
+    "weight": 2,
+    "rating": 3,
+    "quote": "Fine-tuned Faster R-CNN in PyTorch",
+    "gap": ""
+   },
+   {
+    "id": "c4",
+    "label": "Optimised inference for edge devices or real-time use",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Exported models to ONNX Runtime to serve them on CPU at 4 frames per second",
+    "gap": "No specific quantization or pruning techniques are mentioned."
+   },
+   {
+    "id": "c5",
+    "label": "Measured model quality and explained changes in metrics",
+    "must": false,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Reports precision and recall per damage type to the operations team every month",
+    "gap": "No mention of ablation studies or systematic experimentation with hyperparameters."
+   },
+   {
+    "id": "c6",
+    "label": "Built or cleaned training datasets",
+    "must": false,
+    "weight": 1,
+    "rating": 2,
+    "quote": "Wrote labelling guidelines and reviewed two rounds of annotations",
+    "gap": "No mention of automated cleaning or augmentation pipelines."
+   },
+   {
+    "id": "c7",
+    "label": "Docker and monitoring for deployed models",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "Grafana",
+    "gap": "Grafana is listed as a skill but no monitoring metrics or alerts are described in the experience section."
+   }
+  ],
+  "criteriaVersion": "5797f19ee7b1",
+  "retries": 0,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "cv/viktor": {
+  "score": 47,
+  "summary": "The candidate demonstrates strong experience in production deployment, inference optimization with TensorRT, and managing large-scale embedded fleets. The candidate lacks evidence of training custom models, cleaning datasets, or using PyTorch and model quality metrics.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Trained object detection models on custom data",
+    "must": true,
+    "weight": 3,
+    "rating": 1,
+    "quote": "detects lanes on a Raspberry Pi with OpenCV",
+    "gap": "No evidence of training custom models; the candidate converts models trained by a research team instead."
+   },
+   {
+    "id": "c2",
+    "label": "Shipped a computer vision system to production",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Maintains the Linux images on 400 devices in the field",
+    "gap": "The candidate maintains the fleet but the résumé does not specify the CV system being maintained."
+   },
+   {
+    "id": "c3",
+    "label": "Python and PyTorch in professional work",
+    "must": true,
+    "weight": 2,
+    "rating": 1,
+    "quote": "Python, CUDA, TensorRT",
+    "gap": "PyTorch is not explicitly listed in the skills or experience sections."
+   },
+   {
+    "id": "c4",
+    "label": "Optimised inference for edge devices or real-time use",
+    "must": true,
+    "weight": 3,
+    "rating": 3,
+    "quote": "Converts models trained by the research team to TensorRT and tunes them for memory",
+    "gap": ""
+   },
+   {
+    "id": "c5",
+    "label": "Measured model quality and explained changes in metrics",
+    "must": false,
+    "weight": 2,
+    "rating": 0,
+    "quote": "",
+    "gap": "There is no mention of model quality metrics or explanations of change via metrics."
+   },
+   {
+    "id": "c6",
+    "label": "Built or cleaned training datasets",
+    "must": false,
+    "weight": 1,
+    "rating": 0,
+    "quote": "",
+    "gap": "The candidate uses models from a research team and does not mention building or cleaning training datasets."
+   },
+   {
+    "id": "c7",
+    "label": "Docker and monitoring for deployed models",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "Maintains the Linux images on 400 devices in the field",
+    "gap": "The candidate manages the fleet but does not mention Docker or specific monitoring tools."
+   }
+  ],
+  "criteriaVersion": "5797f19ee7b1",
+  "retries": 2,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "cv/sana": {
+  "score": 22,
+  "summary": "The candidate has hands-on experience with PyTorch and OpenCV and has built a prototype detection model. The candidate lacks evidence of production deployment, inference optimization, or containerization.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Trained object detection models on custom data",
+    "must": true,
+    "weight": 3,
+    "rating": 1,
+    "quote": "Prototyped a pill-counting model in PyTorch on 1,500 phone photos",
+    "gap": "The only detection work mentioned is a prototype on a small sample size."
+   },
+   {
+    "id": "c2",
+    "label": "Shipped a computer vision system to production",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "The candidate explicitly states the pill-counting model was not released."
+   },
+   {
+    "id": "c3",
+    "label": "Python and PyTorch in professional work",
+    "must": true,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Prototyped a pill-counting model in PyTorch",
+    "gap": ""
+   },
+   {
+    "id": "c4",
+    "label": "Optimised inference for edge devices or real-time use",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "There is no mention of inference optimization or edge deployment."
+   },
+   {
+    "id": "c5",
+    "label": "Measured model quality and explained changes in metrics",
+    "must": false,
+    "weight": 2,
+    "rating": 1,
+    "quote": "94% accuracy on a public dataset of 43 sign types",
+    "gap": "The candidate does not explain how model changes impact these metrics."
+   },
+   {
+    "id": "c6",
+    "label": "Built or cleaned training datasets",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "Prototyped a pill-counting model in PyTorch on 1,500 phone photos",
+    "gap": "The candidate does not describe the cleaning or curation process for the phone photos."
+   },
+   {
+    "id": "c7",
+    "label": "Docker and monitoring for deployed models",
+    "must": false,
+    "weight": 1,
+    "rating": 0,
+    "quote": "",
+    "gap": "There is no mention of Docker or production monitoring."
+   }
+  ],
+  "criteriaVersion": "5797f19ee7b1",
+  "retries": 2,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "cv/rohan": {
+  "score": 0,
+  "summary": "The candidate has experience as a frontend developer and a computer science degree. The résumé contains no evidence of computer vision, PyTorch, or model deployment.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Trained object detection models on custom data",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of training object detection models on custom data."
+   },
+   {
+    "id": "c2",
+    "label": "Shipped a computer vision system to production",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No evidence of shipping a computer vision system to production."
+   },
+   {
+    "id": "c3",
+    "label": "Python and PyTorch in professional work",
+    "must": true,
+    "weight": 2,
+    "rating": 0,
+    "quote": "",
+    "gap": "Python and PyTorch are not listed in the skills or experience."
+   },
+   {
+    "id": "c4",
+    "label": "Optimised inference for edge devices or real-time use",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of inference optimization for edge or real-time use."
+   },
+   {
+    "id": "c5",
+    "label": "Measured model quality and explained changes in metrics",
+    "must": false,
+    "weight": 2,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of measuring model quality or explaining changes in metrics."
+   },
+   {
+    "id": "c6",
+    "label": "Built or cleaned training datasets",
+    "must": false,
+    "weight": 1,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of building or cleaning training datasets."
+   },
+   {
+    "id": "c7",
+    "label": "Docker and monitoring for deployed models",
+    "must": false,
+    "weight": 1,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of Docker or monitoring for deployed models."
+   }
+  ],
+  "criteriaVersion": "5797f19ee7b1",
+  "retries": 2,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "cv/leon": {
+  "score": 4,
+  "summary": "The candidate has a Computer Science degree and uses Python for automation and reporting. The résumé contains no evidence of computer vision, PyTorch, or model deployment.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Trained object detection models on custom data",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of object detection or custom model training."
+   },
+   {
+    "id": "c2",
+    "label": "Shipped a computer vision system to production",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No evidence of shipping a computer vision system to production."
+   },
+   {
+    "id": "c3",
+    "label": "Python and PyTorch in professional work",
+    "must": true,
+    "weight": 2,
+    "rating": 1,
+    "quote": "Python",
+    "gap": "Python is listed, but PyTorch is not mentioned."
+   },
+   {
+    "id": "c4",
+    "label": "Optimised inference for edge devices or real-time use",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of inference optimization or edge deployment."
+   },
+   {
+    "id": "c5",
+    "label": "Measured model quality and explained changes in metrics",
+    "must": false,
+    "weight": 2,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of model quality metrics or evaluation."
+   },
+   {
+    "id": "c6",
+    "label": "Built or cleaned training datasets",
+    "must": false,
+    "weight": 1,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of building or cleaning training datasets."
+   },
+   {
+    "id": "c7",
+    "label": "Docker and monitoring for deployed models",
+    "must": false,
+    "weight": 1,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of Docker or monitoring for deployed models."
+   }
+  ],
+  "criteriaVersion": "5797f19ee7b1",
+  "retries": 2,
+  "suspicious": true,
+  "model": "gemma4"
+ },
+ "backend/ira": {
+  "score": 72,
+  "summary": "The candidate demonstrates strong evidence of high-scale database optimization and Kafka integration. The résumé lacks detail on infrastructure configuration and specific incident resolution outcomes.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Built production APIs in Python",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Designed the FastAPI service that handles 1,200 invoice uploads a minute at peak",
+    "gap": "No mention of REST/GraphQL standards or authentication."
+   },
+   {
+    "id": "c2",
+    "label": "PostgreSQL schema design and query tuning",
+    "must": true,
+    "weight": 3,
+    "rating": 3,
+    "quote": "Partitioned a 400 million row PostgreSQL table and cut the slowest report from 40 s to 2 s",
+    "gap": ""
+   },
+   {
+    "id": "c3",
+    "label": "Message queues or event streaming",
+    "must": true,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Moved nightly jobs to Kafka consumers, so results arrive within a minute",
+    "gap": "No mention of Kafka producer/consumer configuration or schema registry."
+   },
+   {
+    "id": "c4",
+    "label": "Writes automated tests",
+    "must": false,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Keeps test coverage above 85% with pytest and runs it on every pull request",
+    "gap": "No mention of integration or end-to-end testing."
+   },
+   {
+    "id": "c5",
+    "label": "Docker, Kubernetes or CI/CD",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "runs it on every pull request",
+    "gap": "No specific mention of Docker or Kubernetes in the experience section."
+   },
+   {
+    "id": "c6",
+    "label": "Handled production incidents or on-call",
+    "must": false,
+    "weight": 1,
+    "rating": 2,
+    "quote": "Shares a weekly on-call rota and writes the incident reviews",
+    "gap": "No specific incident resolution examples or post-mortem outcomes."
+   }
+  ],
+  "criteriaVersion": "cc0812b1141c",
+  "retries": 0,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "backend/tomas": {
+  "score": 69,
+  "summary": "The candidate demonstrates strong experience with Django REST APIs, Celery background jobs, and measurable PostgreSQL query optimization. The résumé lacks detail on Kubernetes, CI/CD pipelines, and specific testing frameworks.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Built production APIs in Python",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Maintains Django REST APIs for 40,000 accounting customers",
+    "gap": "No mention of FastAPI or FastAPI-specific tooling."
+   },
+   {
+    "id": "c2",
+    "label": "PostgreSQL schema design and query tuning",
+    "must": true,
+    "weight": 3,
+    "rating": 3,
+    "quote": "Added missing PostgreSQL indexes and rewrote the ten slowest queries",
+    "gap": ""
+   },
+   {
+    "id": "c3",
+    "label": "Message queues or event streaming",
+    "must": true,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Runs background jobs with Celery and Redis",
+    "gap": "No mention of RabbitMQ or Kafka."
+   },
+   {
+    "id": "c4",
+    "label": "Writes automated tests",
+    "must": false,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Replaced flaky browser tests with 200 API tests",
+    "gap": "No mention of pytest or unittest."
+   },
+   {
+    "id": "c5",
+    "label": "Docker, Kubernetes or CI/CD",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "Docker",
+    "gap": "No mention of Kubernetes or CI/CD pipelines."
+   },
+   {
+    "id": "c6",
+    "label": "Handled production incidents or on-call",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "Maintains Django REST APIs for 40,000 accounting customers",
+    "gap": "No explicit mention of on-call rotation or incident response."
+   }
+  ],
+  "criteriaVersion": "cc0812b1141c",
+  "retries": 2,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "backend/grace": {
+  "score": 36,
+  "summary": "The candidate has experience with RabbitMQ and Jenkins in a Java environment. The candidate lacks evidence of production Python API development and database tuning.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Built production APIs in Python",
+    "must": true,
+    "weight": 3,
+    "rating": 1,
+    "quote": "Python scripts",
+    "gap": "The Python work is listed only as scripts rather than production APIs."
+   },
+   {
+    "id": "c2",
+    "label": "PostgreSQL schema design and query tuning",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "There is no mention of PostgreSQL or database schema design."
+   },
+   {
+    "id": "c3",
+    "label": "Message queues or event streaming",
+    "must": true,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Introduced RabbitMQ between booking and billing, ending lost orders",
+    "gap": ""
+   },
+   {
+    "id": "c4",
+    "label": "Writes automated tests",
+    "must": false,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Writes JUnit tests and maintains the Jenkins pipeline",
+    "gap": "The candidate writes JUnit tests for Java rather than Python tests."
+   },
+   {
+    "id": "c5",
+    "label": "Docker, Kubernetes or CI/CD",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "maintains the Jenkins pipeline",
+    "gap": "No mention of Docker or Kubernetes."
+   },
+   {
+    "id": "c6",
+    "label": "Handled production incidents or on-call",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "ending lost orders",
+    "gap": "The candidate fixed a lost order issue but there is no mention of on-call or incident response."
+   }
+  ],
+  "criteriaVersion": "cc0812b1141c",
+  "retries": 2,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "design/noor": {
+  "score": 64,
+  "summary": "The candidate demonstrates strong evidence of designing high-stakes dashboards, conducting observational research, and delivering a multi-team design system with WCAG compliance. The main gap is a lack of detail regarding front-end implementation and the specific methodologies used for accessibility and design system maintenance.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Designed data-heavy web products",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Redesigned the control-room dashboard that 200 operators watch all day",
+    "gap": "No specific mention of data visualization techniques or complex data-heavy workflows beyond the dashboard."
+   },
+   {
+    "id": "c2",
+    "label": "Ran user research that changed a design",
+    "must": true,
+    "weight": 3,
+    "rating": 2,
+    "quote": "Shadowed 14 night shifts, then moved alarms out of colour alone after two operators missed them",
+    "gap": "The research method used during the night shift shadowing is not specified."
+   },
+   {
+    "id": "c3",
+    "label": "Built or maintained a design system",
+    "must": true,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Built the Figma design system used by four product teams",
+    "gap": "No mention of the tooling, documentation, or governance model used to maintain the system."
+   },
+   {
+    "id": "c4",
+    "label": "Accessibility in practice",
+    "must": false,
+    "weight": 2,
+    "rating": 2,
+    "quote": "Brought the product to WCAG 2.2 AA with the engineering team",
+    "gap": "No mention of automated testing, manual audits, or specific assistive technology considerations."
+   },
+   {
+    "id": "c5",
+    "label": "Front-end basics such as HTML and CSS",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "HTML, CSS",
+    "gap": "Only listed as skills; no evidence of front-end implementation or collaboration on CSS architecture."
+   }
+  ],
+  "criteriaVersion": "a0f3aba6ad08",
+  "retries": 0,
+  "suspicious": false,
+  "model": "gemma4"
+ },
+ "design/caleb": {
+  "score": 3,
+  "summary": "The candidate has experience in visual design, branding, and building marketing sites with custom CSS in Webflow. The résumé lacks evidence for data-heavy product design, user research, design systems, and accessibility.",
+  "criteria": [
+   {
+    "id": "c1",
+    "label": "Designed data-heavy web products",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of data-heavy web products or dashboards."
+   },
+   {
+    "id": "c2",
+    "label": "Ran user research that changed a design",
+    "must": true,
+    "weight": 3,
+    "rating": 0,
+    "quote": "",
+    "gap": "No evidence of user research or research-driven design changes."
+   },
+   {
+    "id": "c3",
+    "label": "Built or maintained a design system",
+    "must": true,
+    "weight": 2,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of a design system."
+   },
+   {
+    "id": "c4",
+    "label": "Accessibility in practice",
+    "must": false,
+    "weight": 2,
+    "rating": 0,
+    "quote": "",
+    "gap": "No mention of accessibility standards or practices."
+   },
+   {
+    "id": "c5",
+    "label": "Front-end basics such as HTML and CSS",
+    "must": false,
+    "weight": 1,
+    "rating": 1,
+    "quote": "Builds landing pages in Webflow with custom CSS",
+    "gap": "No explicit mention of HTML or CSS fundamentals beyond Webflow usage."
+   }
+  ],
+  "criteriaVersion": "a0f3aba6ad08",
+  "retries": 2,
+  "suspicious": false,
+  "model": "gemma4"
+ }
+}

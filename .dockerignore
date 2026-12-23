@@ -1,0 +1,13 @@
+.git
+.github
+k8s
+**/.env
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+interview/backend/.venv
+interview/backend/data
+interview/backend/tests
+interview/backend/uploads
+interview/backend/daily_budget.json
